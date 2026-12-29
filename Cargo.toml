@@ -1,0 +1,17 @@
+[package]
+name = "tree-sitter-blood"
+version = "0.1.0"
+description = "Rust bindings for the Blood Tree-sitter grammar"
+repository = "https://github.com/githits-com/tree-sitter-blood"
+edition = "2024"
+license = "MIT"
+include = ["Cargo.toml", "LICENSE", "build.rs", "bindings/rust/lib.rs", "src/parser.c", "src/scanner.c", "src/tree_sitter/*.h"]
+
+[lib]
+path = "bindings/rust/lib.rs"
+
+[dependencies]
+tree-sitter-language = "0.1"
+
+[build-dependencies]
+cc = "1.2"
